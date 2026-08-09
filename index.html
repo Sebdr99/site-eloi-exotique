@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eloi Exotique – Commerce de produits exotiques à Mainvilliers (28)</title>
+<meta name="description" content="Eloi Exotique, commerce de détail à Mainvilliers (28) en Eure-et-Loir. Produits exotiques sélectionnés, conseil personnalisé, devis gratuit sur demande. Intervention dans tout le 28.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1b3a2f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d3557%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-family=%27system-ui%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --vert-fonce:#12291f;
+    --vert:#1b3a2f;
+    --vert-clair:#2e5c46;
+    --or:#c88a2e;
+    --or-clair:#e0a94f;
+    --creme:#faf6ee;
+    --texte:#1c1c1a;
+    --texte-clair:#4a4a44;
+    --blanc:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    color:var(--texte);
+    background:var(--creme);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  .container{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+  section{padding:72px 0}
+
+  /* Skip link */
+  .skip-link{
+    position:absolute;left:-999px;top:0;background:var(--or);color:#1c1c1a;
+    padding:12px 20px;z-index:200;border-radius:0 0 8px 0;font-weight:700;
+  }
+  .skip-link:focus{left:0}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:var(--vert-fonce);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    color:var(--creme);
+    font-weight:800;
+    font-size:1.15rem;
+    letter-spacing:.02em;
+    text-decoration:none;
+  }
+  .logo .leaf{width:30px;height:30px;flex:none}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{
+    color:#e9e5da;text-decoration:none;font-size:.95rem;font-weight:600;
+    padding:6px 2px;border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{border-color:var(--or-clair)}
+  .nav-cta{
+    display:inline-block;background:var(--or);color:#1c1c1a;
+    padding:10px 20px;border-radius:999px;text-decoration:none;
+    font-weight:700;font-size:.9rem;white-space:nowrap;
+  }
+  .nav-cta:hover,.nav-cta:focus-visible{background:var(--or-clair)}
+  .nav-mobile-hide{display:flex}
+
+  /* Hero */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(200,138,46,.35), transparent 60%),
+      linear-gradient(160deg,var(--vert-fonce) 0%,var(--vert) 55%,var(--vert-clair) 100%);
+    color:var(--creme);
+    padding:96px 0 110px;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;inset:0;
+    background-image:
+      repeating-linear-gradient(115deg, rgba(255,255,255,.035) 0 2px, transparent 2px 34px);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.18);
+    color:var(--or-clair);
+    font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem,4.2vw,3.2rem);
+    line-height:1.12;
+    font-weight:800;
+    letter-spacing:-.01em;
+    margin-bottom:20px;
+  }
+  .hero h1 span{color:var(--or-clair)}
+  .hero p.lead{
+    font-size:1.15rem;
+    color:#e7e3d8;
+    max-width:52ch;
+    margin-bottom:32px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 26px;border-radius:999px;
+    font-weight:700;font-size:1rem;text-decoration:none;
+    border:2px solid transparent;
+    transition:transform .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--or);color:#1c1c1a}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--or-clair)}
+  .btn-outline{border-color:rgba(255,255,255,.5);color:var(--creme)}
+  .btn-outline:hover,.btn-outline:focus-visible{border-color:var(--or-clair);color:var(--or-clair)}
+
+  .hero-art{
+    position:relative;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .hero-art svg{width:100%;height:auto;max-width:380px}
+
+  .hero-badges{
+    position:relative;
+    display:flex;gap:14px;flex-wrap:wrap;
+    margin-top:44px;
+  }
+  .hero-badge{
+    display:flex;align-items:center;gap:10px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    padding:10px 16px;border-radius:12px;
+    font-size:.88rem;font-weight:600;color:#eee9dc;
+  }
+  .hero-badge svg{width:20px;height:20px;flex:none;color:var(--or-clair)}
+
+  /* Section headings */
+  .section-head{max-width:640px;margin:0 auto 48px;text-align:center}
+  .kicker{
+    display:inline-block;color:var(--or);font-weight:800;font-size:.8rem;
+    letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;
+  }
+  h2{
+    font-size:clamp(1.6rem,3vw,2.2rem);
+    font-weight:800;color:var(--vert-fonce);letter-spacing:-.01em;margin-bottom:14px;
+  }
+  .section-head p{color:var(--texte-clair);font-size:1.05rem}
+
+  /* Services */
+  .services-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+  }
+  .service-card{
+    background:var(--blanc);
+    border:1px solid #e7e0cf;
+    border-radius:var(--radius);
+    padding:32px 26px;
+    box-shadow:0 1px 2px rgba(20,20,10,.04);
+  }
+  .service-icon{
+    width:54px;height:54px;border-radius:14px;
+    background:linear-gradient(135deg,var(--vert),var(--vert-clair));
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;
+  }
+  .service-icon svg{width:28px;height:28px;color:var(--or-clair)}
+  .service-card h3{font-size:1.2rem;color:var(--vert-fonce);margin-bottom:10px;font-weight:800}
+  .service-card p{color:var(--texte-clair);font-size:.98rem}
+
+  /* Zone */
+  .zone{
+    background:var(--vert-fonce);
+    color:var(--creme);
+    position:relative;
+    overflow:hidden;
+  }
+  .zone::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(800px 400px at 10% 100%, rgba(200,138,46,.25), transparent 60%);
+  }
+  .zone-inner{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .zone h2{color:var(--creme)}
+  .zone .kicker{color:var(--or-clair)}
+  .zone p{color:#e3ded0;font-size:1.02rem;margin-bottom:18px}
+  .zone-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:22px}
+  .zone-list li{display:flex;align-items:center;gap:12px;font-weight:600;color:#f1ede1}
+  .zone-list svg{width:20px;height:20px;color:var(--or-clair);flex:none}
+  .zone-map{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);
+    padding:28px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .zone-map svg{width:100%;max-width:320px;height:auto}
+
+  /* Pourquoi nous */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .why-card{
+    text-align:center;
+    padding:30px 20px;
+    border-radius:var(--radius);
+    background:linear-gradient(180deg,#fff,#fbf7ee);
+    border:1px solid #ecdfc3;
+  }
+  .why-icon{
+    width:60px;height:60px;border-radius:50%;
+    background:linear-gradient(135deg,var(--or),var(--or-clair));
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 18px;
+  }
+  .why-icon svg{width:30px;height:30px;color:#1c1c1a}
+  .why-card h3{color:var(--vert-fonce);font-size:1.1rem;margin-bottom:8px;font-weight:800}
+  .why-card p{color:var(--texte-clair);font-size:.95rem}
+
+  /* Contact */
+  .contact{
+    background:linear-gradient(160deg,var(--vert) 0%,var(--vert-fonce) 100%);
+    color:var(--creme);
+    text-align:center;
+  }
+  .contact h2{color:var(--creme)}
+  .contact p{color:#e7e3d8;max-width:56ch;margin:0 auto 32px;font-size:1.05rem}
+  .contact-ctas{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+  .contact-note{font-size:.88rem;color:#cfc9b8}
+
+  footer{
+    background:var(--vert-fonce);
+    color:#c9c3b3;
+    padding:36px 0 100px;
+    font-size:.88rem;
+  }
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+  footer a{color:#e7e3d8;text-decoration:underline}
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:150;
+    display:none;
+    background:var(--vert-fonce);
+    border-top:1px solid rgba(255,255,255,.12);
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    box-shadow:0 -4px 18px rgba(0,0,0,.25);
+  }
+  .sticky-cta a{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;background:var(--or);color:#1c1c1a;
+    padding:14px 18px;border-radius:999px;
+    font-weight:800;text-decoration:none;font-size:1rem;
+  }
+
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr}
+    .hero-art{order:-1;max-width:260px;margin:0 auto}
+    .services-grid,.why-grid{grid-template-columns:1fr}
+    .zone-inner{grid-template-columns:1fr}
+    .nav-mobile-hide{display:none}
+    .sticky-cta{display:block}
+    body{padding-bottom:0}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="Eloi Exotique, accueil">
+      <svg class="leaf" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M16 2C9 6 5 12 5 18c0 6 5 11 11 11s11-5 11-11c0-6-4-12-11-16z" fill="#e0a94f"/>
+        <path d="M16 6v20" stroke="#12291f" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M16 12c-2.5 0-5 1.5-6 4M16 18c2.5 0 5 1.2 6 3.5" stroke="#12291f" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      Eloi Exotique
+    </a>
+    <ul class="nav-links nav-mobile-hide">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#pourquoi">Pourquoi nous</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta nav-mobile-hide" href="mailto:contact@eloi-exotique.fr">Devis gratuit</a>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- HERO -->
+  <div id="top" class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Commerce de détail · Mainvilliers (28)</span>
+        <h1>Eloi Exotique, votre <span>épicerie exotique</span> de confiance en Eure-et-Loir</h1>
+        <p class="lead">
+          Une sélection de produits exotiques choisis avec soin, un accueil chaleureux et
+          des conseils personnalisés pour sublimer votre quotidien. Basés à Mainvilliers, nous servons
+          tout le département 28.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="mailto:contact@eloi-exotique.fr">
+            Nous contacter
+          </a>
+          <a class="btn btn-outline" href="#contact">Devis gratuit sur demande</a>
+        </div>
+        <div class="hero-badges">
+          <span class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.5 6.5L21 10l-5.5 4 2 7-5.5-4-5.5 4 2-7L3 10l6.5-1.5L12 2z" fill="currentColor"/></svg>
+            Commerce local
+          </span>
+          <span class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/></svg>
+            Réactivité assurée
+          </span>
+          <span class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Devis gratuit
+          </span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#e0a94f" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#e0a94f" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="fruit1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e0a94f"/>
+              <stop offset="100%" stop-color="#c88a2e"/>
+            </linearGradient>
+            <linearGradient id="fruit2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2e5c46"/>
+              <stop offset="100%" stop-color="#12291f"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="190" r="170" fill="url(#glow)"/>
+          <circle cx="150" cy="150" r="70" fill="url(#fruit1)"/>
+          <circle cx="255" cy="130" r="46" fill="url(#fruit2)"/>
+          <circle cx="235" cy="255" r="58" fill="url(#fruit1)"/>
+          <circle cx="130" cy="255" r="34" fill="url(#fruit2)"/>
+          <path d="M150 84c8-18 26-24 40-18" stroke="#12291f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M255 88c4-12 16-16 26-12" stroke="#12291f" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Nos services</span>
+        <h2>Une offre pensée pour les amateurs d'exotisme</h2>
+        <p>De la sélection des produits au conseil sur-mesure, Eloi Exotique vous accompagne à chaque étape.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c-4.5-3-8-6.5-8-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-3.5 8-8 11z" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Sélection de produits exotiques</h3>
+          <p>Fruits, épices et spécialités venus d'ailleurs, choisis pour leur qualité et leur fraîcheur, disponibles en boutique à Mainvilliers.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Conseil personnalisé</h3>
+          <p>Notre équipe vous guide dans le choix des produits selon vos goûts, vos recettes et vos envies de découverte.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 7V5a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Commandes sur mesure</h3>
+          <p>Besoin d'une quantité particulière ou d'un produit spécifique pour un événement ? Nous préparons votre commande sur demande.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONE D'INTERVENTION -->
+  <section id="zone" class="zone">
+    <div class="container zone-inner">
+      <div>
+        <span class="kicker">Zone d'intervention</span>
+        <h2>Basés à Mainvilliers, présents dans tout le 28</h2>
+        <p>Notre boutique accueille les particuliers et professionnels de Mainvilliers et de l'ensemble de l'Eure-et-Loir.</p>
+        <ul class="zone-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+            Mainvilliers et Chartres Métropole
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+            Ensemble du département Eure-et-Loir (28)
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+            Communes environnantes sur demande
+          </li>
+        </ul>
+      </div>
+      <div class="zone-map" aria-hidden="true">
+        <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="150" cy="150" r="120" fill="none" stroke="#e0a94f" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <circle cx="150" cy="150" r="80" fill="none" stroke="#e0a94f" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <circle cx="150" cy="150" r="9" fill="#e0a94f"/>
+          <path d="M150 150l0 -9" stroke="#e0a94f" stroke-width="2"/>
+          <text x="150" y="180" text-anchor="middle" fill="#f1ede1" font-size="13" font-family="sans-serif" font-weight="700">Mainvilliers (28)</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- POURQUOI NOUS -->
+  <section id="pourquoi">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Pourquoi nous choisir</span>
+        <h2>L'exotisme, avec la proximité en plus</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke="#1c1c1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Devis gratuit</h3>
+          <p>Une estimation claire et sans engagement pour toute demande particulière ou commande groupée.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z" stroke="#1c1c1a" stroke-width="2"/></svg>
+          </div>
+          <h3>Commerce local</h3>
+          <p>Implantés à Mainvilliers, nous connaissons les attentes des habitants de l'Eure-et-Loir.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#1c1c1a"/></svg>
+          </div>
+          <h3>Réactivité</h3>
+          <p>Une équipe disponible et réactive pour répondre rapidement à vos demandes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <span class="kicker">Contact</span>
+      <h2>Une envie d'exotisme ? Parlons-en</h2>
+      <p>
+        Contactez-nous par e-mail pour toute question ou demande de devis gratuit.
+        Nous revenons vers vous dans les meilleurs délais.
+      </p>
+      <div class="contact-ctas">
+        <a class="btn btn-primary" href="mailto:contact@eloi-exotique.fr">Nous contacter</a>
+      </div>
+      <p class="contact-note">contact@eloi-exotique.fr · Mainvilliers, Eure-et-Loir (28)</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>&copy; <span id="annee">2026</span> Eloi Exotique — Mainvilliers (28), France</span>
+    <a href="mailto:contact@eloi-exotique.fr">contact@eloi-exotique.fr</a>
+  </div>
+</footer>
+
+<!-- CTA sticky mobile -->
+<div class="sticky-cta">
+  <a href="mailto:contact@eloi-exotique.fr">Nous contacter — Devis gratuit</a>
+</div>
+
+<script defer>
+  document.getElementById('annee').textContent = new Date().getFullYear();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Eloi Exotique",
+  "description": "Commerce de détail spécialisé en produits exotiques à Mainvilliers, Eure-et-Loir.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mainvilliers",
+    "postalCode": "28300",
+    "addressRegion": "Eure-et-Loir",
+    "addressCountry": "FR"
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Eure-et-Loir (28)"
+  },
+  "email": "contact@eloi-exotique.fr"
+}
+</script>
+
+</body>
+</html>
